@@ -12,7 +12,7 @@ It retrieves evidence from **industry best-practice PDFs**, then answers using a
 
 ## Quickstart
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/vishuva-pal/sca-coach.git
 cd sca-coach
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
