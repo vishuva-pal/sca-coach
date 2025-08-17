@@ -1,0 +1,24 @@
+# venvs
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Data
+.chroma/
+papers/
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env

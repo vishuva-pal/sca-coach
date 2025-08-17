@@ -1,0 +1,7 @@
+streamlit
+chromadb>=0.5.3
+pypdf
+sentence-transformers>=3.0.1
+openai>=1.40.0
+uvicorn
+packaging
